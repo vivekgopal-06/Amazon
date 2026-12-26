@@ -9,7 +9,7 @@ test('title' , async({page}) =>{
     await page.reload();
     await page.goBack();
     await page.goBack();
-    // await page.goForward();
+   
 
  await page.goto("https://www.amazon.in/");
 await page.waitForTimeout(3000);
