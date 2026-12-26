@@ -28,6 +28,6 @@ await page.locator('//input[@id="identifierId"]').fill('Apple');
 // await page.keyboard.up('Shift');
 await page.locator('//input[@id="identifierId"]').press('Control+A');
 await page.locator('//input[@id="identifierId"]').press('Backspace');
-await page.waitForTimeout(3000);
+await page.waitForTimeout(1000);
 
 })
