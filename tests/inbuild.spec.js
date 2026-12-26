@@ -59,7 +59,7 @@
    await flipkart.goto("https://www.redbus.in/");
    const url=flipkart.url();
    console.log(url);
-   const title=flipkart.title();
-   console.log(title);
+   const titlename=flipkart.title();
+   console.log(titlename);
     
   })
