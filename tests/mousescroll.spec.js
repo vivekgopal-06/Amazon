@@ -19,7 +19,7 @@ await page.waitForTimeout(3000);
 
 })
 
-// scroll up and scroll down
+// scroll up and scroll 
 test('scroll up',async({page})=>{
 
 await page.goto("https://www.amazon.in/");
