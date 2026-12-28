@@ -14,7 +14,7 @@ test('locators', async({page}) => {
 // await page.screenshot({path:'D:/playwright/screenshot/saucedemo.png'});
 
 
-name="Vivek"
+name="Nirvik"
 await page.goto("https://www.saucedemo.com/");
  //[atr^="value"]
 await page.locator('[placeholder^="Username"]').fill('visual_user');
