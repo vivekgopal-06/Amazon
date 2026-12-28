@@ -32,7 +32,7 @@ await page.waitForTimeout(3000);
 
 })
 
-
+//drag and drop
 
 test('drag and drop', async({page})=>{
 
