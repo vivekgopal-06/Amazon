@@ -14,7 +14,7 @@ test('locators', async({page}) => {
 // await page.screenshot({path:'D:/playwright/screenshot/saucedemo.png'});
 
 
-name="Goodnight"
+
 await page.goto("https://www.saucedemo.com/");
  //[atr^="value"]
 await page.locator('[placeholder^="Username"]').fill('visual_user');
@@ -25,6 +25,5 @@ await page.waitForTimeout(3000);
  await page.waitForTimeout(3000);
  // //[atr*="value"] -contains
  await page.locator('[type*="sub"]').click();
-
-
+ console.log("hi allow");
 })
