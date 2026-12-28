@@ -25,5 +25,5 @@ await page.waitForTimeout(3000);
  await page.waitForTimeout(3000);
  // //[atr*="value"] -contains
  await page.locator('[type*="sub"]').click();
- console.log("hi allow");
+ 
 })
