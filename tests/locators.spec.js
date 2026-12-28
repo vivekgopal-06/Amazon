@@ -13,6 +13,8 @@ test('locators', async({page}) => {
 // await page.waitForTimeout(3000);
 // await page.screenshot({path:'D:/playwright/screenshot/saucedemo.png'});
 
+
+// vivek pavithra nirvik
 await page.goto("https://www.saucedemo.com/");
  //[atr^="value"]
 await page.locator('[placeholder^="Username"]').fill('visual_user');
