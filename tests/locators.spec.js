@@ -2,7 +2,6 @@ import {test} from '@playwright/test'
 test('locators', async({page}) => { 
 
 // await page.goto("https://www.saucedemo.com/");
-// //#id
 // await page.locator('#user-name').fill('error_user');
 // await page.waitForTimeout(3000);
 // // [ atr="value"]

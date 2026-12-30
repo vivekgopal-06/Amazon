@@ -10,6 +10,10 @@
   "type": "commonjs",
   "devDependencies": {
     "@playwright/test": "^1.65.2",
-    "@types/node": "^26.6.11"
+    "@types/node": "^26.6.11",
+    "allure-commandline": "^2.46.2"
+  },
+  "dependencies": {
+    "allure-playwright": "^3.17.0"
   }
 }
