@@ -8,5 +8,5 @@ await expect(page.locator('//input[@id="login-button"]')).toBeEnabled();
 // await expect(page.locator('//input[@id="login-button"]')).toBeDisabled();
 await expect(page).toHaveURL('https://www.saucedemo.com/');
 await expect(page).toHaveTitle('Swag Labs');
-conosle.log("assertion completed");
+console.log("assertion completed");
 })
